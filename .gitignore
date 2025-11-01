@@ -1,0 +1,45 @@
+# VS/Build
+.vs/
+bin/
+obj/
+[Bb]uild/
+[Ll]og/
+*.obj
+*.pdb
+*.idb
+*.tlb
+*.log
+*.tlog
+*.cache
+*.user
+*.userosscache
+*.suo
+*.opensdf
+*.sdf
+*.ipch
+*.aps
+*.ncb
+*.opendb
+
+# NuGet
+packages/
+*.nupkg
+project.lock.json
+paket-files/
+
+# Misc
+*.tmp
+*.DS_Store
+Thumbs.db
+
+# SDK & archives
+*.zip
+*.7z
+*.tar
+*.gz
+
+# If you don’t want the vendor DLL tracked, uncomment next line:
+# EAF_focuser.dll
+
+# If you have a thirdparty folder you want ignored entirely:
+# thirdparty/
